@@ -12,7 +12,7 @@ const portfolio = {
     "I build and ship web applications, with Python as my main language. I have worked across design, development, testing and containerised delivery, and was mentored in Linux and CI/CD basics while interning with an enterprise infrastructure team. I'm looking for a junior software, cloud support or DevOps role where I can keep growing across the delivery lifecycle.",
   photo: "/profile.jpg",
   introVideo: "/about-me.mp4",
-  resume: "/resume.pdf",
+  resume: "/Elysha Sophia Ridzuan – Resume.pdf",
 
   contact: {
     email: "elyshasophia.ridzuan@gmail.com",
