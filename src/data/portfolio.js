@@ -35,15 +35,16 @@ const portfolio = {
         "Learned Linux basics, Git version control and CI/CD concepts under the guidance of senior engineers; committed work and wrote README documentation in the team's GitLab repository",
       ],
     },
-    {
-      title: "Freelance Web Developer",
-      company: "RTS (Penang branch)",
-      location: "Remote",
-      period: "2026",
-      points: [
-        "Designed a milestone-tracking dashboard embedded in Google Sites for office TV displays and mobile, fed live from a published Google Sheet",
-      ],
-    },
+    // Hidden for now — uncomment to show the RTS freelance work again.
+    // {
+    //   title: "Freelance Web Developer",
+    //   company: "RTS (Penang branch)",
+    //   location: "Remote",
+    //   period: "2026",
+    //   points: [
+    //     "Designed a milestone-tracking dashboard embedded in Google Sites for office TV displays and mobile, fed live from a published Google Sheet",
+    //   ],
+    // },
     {
       title: "Frontend & Backend Programmer Intern",
       company: "Map2U Sdn Bhd",
