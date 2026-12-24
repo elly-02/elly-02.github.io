@@ -85,9 +85,10 @@ const portfolio = {
     {
       title: "Smart Waste Monitoring System",
       subtitle: "APU Green Campus Initiative · Project Manager, 7 members",
-      stack: ["Project management", "Figma", "Budget & scheduling"],
+      stack: ["Project management", "Milestone tracking", "Risk & issue logs"],
       points: [
-        "Led the project charter, budget and resource plan, Gantt schedule-variance tracking and five performance reports",
+        "Led planning and coordination over 13 weeks and delivered all ten charter milestones",
+        "Led an Instagram awareness campaign that beat its post and follower targets (15 posts, 89 followers), and oversaw prototype testing (16 of 16 test cases passed)",
       ],
       links: [],
     },
