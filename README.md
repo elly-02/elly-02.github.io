@@ -1,4 +1,4 @@
-# Elysha Sophia Ridzuan — Portfolio
+# Elysha Sophia Ridzuan: Portfolio
 
 Personal portfolio built with React, tested and deployed to GitHub Pages by a GitHub Actions pipeline.
 
