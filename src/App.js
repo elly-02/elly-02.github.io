@@ -116,7 +116,7 @@ export default function App() {
             <p className="eyebrow hero-in" style={{ animationDelay: "0ms" }}>Hello, I'm</p>
             <h1 className="hero-in" style={{ animationDelay: "120ms" }}>{data.name}</h1>
             <p className="hero-role hero-in" style={{ animationDelay: "240ms" }}>
-              {data.role} — focused on <RotatingWord />
+              {data.role}, focused on <RotatingWord />
             </p>
             <p className="hero-summary hero-in" style={{ animationDelay: "360ms" }}>{data.summary}</p>
 
