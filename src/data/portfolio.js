@@ -1,15 +1,15 @@
 // src/data/portfolio.js
 // All portfolio content lives here. Edit this file to update the site,
-// then commit and push — Vercel redeploys automatically.
+// then commit and push to main; GitHub Actions redeploys the site.
 
 const portfolio = {
   name: "Elysha Sophia Ridzuan",
   fullName: "Elysha Sophia Binti Ridzuan",
-  role: "Software Engineering Graduate · Feb 2027",
+  role: "Final-year Software Engineering student graduating Feb 2027",
   focus: "Software Development · Cloud · DevOps",
   location: "Semenyih, Selangor",
   summary:
-    "I build and ship web applications, with Python as my main language. I have worked across design, development, testing and containerised delivery, and was mentored in Linux and CI/CD basics while interning with an enterprise infrastructure team. I'm looking for a junior software, cloud support or DevOps role where I can keep growing across the delivery lifecycle.",
+    "I build and ship web applications, with Python as my main language. I have worked across design, development, testing and containerised delivery, and was mentored in Linux and CI/CD basics while interning with an enterprise infrastructure team. I'm looking for a junior software, cloud support or DevOps role where I can keep growing across the delivery lifecycle. Available to start from mid-March 2027.",
   photo: "/profile.jpg",
   introVideo: "/about-me.mp4",
   resume: "/Elysha_Sophia_Ridzuan–Resume.pdf",
@@ -64,10 +64,10 @@ const portfolio = {
       points: [
         "Policy-driven approval engine for leave and claims, routing requests to supervisors with audit logging and in-app notifications",
         "Payroll with EPF/SOCSO/EIS/PCB calculations, PDF payslips, a plain-language payslip explainer and a readiness check that blocks finalisation until issues are resolved",
-        "Single-developer Kanban in Jira, feature → dev → main branching, PR merges and automated API tests in CI",
+        "Single-developer Kanban in Jira, feature, dev and main branches, PR merges and automated API tests in CI",
       ],
       links: [],
-      note: "Private repository — walkthrough available on request",
+      note: "Private repository. Walkthrough available on request",
     },
     {
       title: "AI Diabetes Risk Assessment",
@@ -102,8 +102,8 @@ const portfolio = {
 
   certifications: [
     { name: "Rocheston Certified AI Engineer (RCAI)", status: "2026" },
-    { name: "Microsoft AI-901 Azure AI Fundamentals", status: "Expected Dec 2026" },
-    { name: "AWS Certified AI Practitioner", status: "Expected Dec 2026" },
+    { name: "Microsoft AI-901 Azure AI Fundamentals", status: "Expected Jan 2027" },
+    { name: "AWS Certified AI Practitioner", status: "Expected Jan 2027" },
   ],
 
   education: [
